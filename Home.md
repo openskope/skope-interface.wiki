@@ -1,5 +1,5 @@
 Welcome to the skope-interface wiki!
 
-Latest deployed version: http://141.142.209.157:63830/app
+Latest deployed version: https://staging.openskope.org/app
 
-Release 0.1 Scrum Board: https://github.com/orgs/openskope/projects/6
+Public Release Scrum Board: https://github.com/orgs/openskope/projects/9
